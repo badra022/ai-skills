@@ -1,0 +1,99 @@
+{
+  "blader/humanizer": {
+    "commit": "897c4c2d4ba6af94e842382c0a1df9fea419e121",
+    "path": "skills/humanizer"
+  },
+  "hardikpandya/stop-slop": {
+    "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
+    "path": "skills/stop-slop"
+  },
+  "charlie947/voiceprint": {
+    "commit": "1b608b6e4d759502d3987ad00b182ecfe23102b9",
+    "path": "skills/voiceprint"
+  },
+  "charlie947/answer-first": {
+    "commit": "b1631b37e4215469effa90bba8336de59cd9e3ac",
+    "path": "skills/answer-first"
+  },
+  "ayghri/i-have-adhd": {
+    "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+    "path": "skills/i-have-adhd"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+    "path": "skills/ui-ux-pro-max"
+  },
+  "Leonxlnx/taste-skill": {
+    "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
+    "path": "skills/design-taste-frontend"
+  },
+  "Nutlope/hallmark": {
+    "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "path": "skills/hallmark"
+  },
+  "pbakaus/impeccable": {
+    "commit": "98b3a9d307d5e2477bac5fba66b557c8728bf3ad",
+    "path": "skills/impeccable"
+  },
+  "VoltAgent/awesome-design-md": {
+    "commit": "990a5dcc995de6690a4af28ad65c2cad0b2eb475",
+    "path": "references/awesome-design-md"
+  },
+  "google-labs-code/design.md": {
+    "commit": "326ec860e51fce0241ce4d750df0fe880a374759",
+    "path": "references/design.md"
+  },
+  "Egonex-AI/Understand-Anything": {
+    "commit": "c52a8315e7e6df3c56cac6313a3d3dd9cbd7900a",
+    "path": "understand-anything"
+  },
+  "cathrynlavery/diagram-design": {
+    "commit": "53c31583f133f4688563c1801725712152f3729f",
+    "path": "skills/diagram-design"
+  },
+  "tt-a1i/archify": {
+    "commit": "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
+    "path": "skills/archify"
+  },
+  "zarazhangrui/frontend-slides": {
+    "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "path": "skills/frontend-slides"
+  },
+  "felixgeelhaar/skills": {
+    "commit": "5a2e3ad8d9f7ddbfd15df295ede6c484dfbd6447",
+    "paths": [
+      "skills/ai-expert",
+      "skills/bizops-expert",
+      "skills/coach-expert",
+      "skills/communication-expert",
+      "skills/content-editor",
+      "skills/content-expert",
+      "skills/customer-success-expert",
+      "skills/data-expert",
+      "skills/devops-expert",
+      "skills/engineering-expert",
+      "skills/executive-assistant-expert",
+      "skills/facilitation-expert",
+      "skills/finance-expert",
+      "skills/fitness-coach-expert",
+      "skills/frontend-expert",
+      "skills/growth-expert",
+      "skills/gtm-expert",
+      "skills/learning-expert",
+      "skills/legal-expert",
+      "skills/people-expert",
+      "skills/personal-finance-expert",
+      "skills/product-expert",
+      "skills/project-expert",
+      "skills/quality-expert",
+      "skills/rdops-expert",
+      "skills/revops-expert",
+      "skills/sales-expert",
+      "skills/security-expert",
+      "skills/strategy-expert",
+      "skills/thinking-expert",
+      "skills/ux-expert",
+      "skills/wellness-expert"
+    ]
+  }
+}
